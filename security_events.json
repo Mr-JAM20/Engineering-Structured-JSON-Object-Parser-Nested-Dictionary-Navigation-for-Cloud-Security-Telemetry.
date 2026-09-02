@@ -1,0 +1,1 @@
+{"timestamp": "2026-08-29T17:50:12Z", "agent": "Windows-Endpoint", "rule": {"id": 100015, "level": 12, "description": "LOCAL LAB TRAP: File modification detected!"}, "data": {"srcip": "185.220.101.5", "target_file": "C:/Windows/System32/drivers/etc/hosts"}}
